@@ -866,5 +866,9 @@
       ],
       "conclusion": "Cette étude RIMAN RESEARCH confirme que, bien que la formulation Giant BYoungPool™ offre des bénéfices supérieurs d'apaisement et d'hydratation validés par des scores moyens élevés (3,65 et 3,73 respectivement), sa pénétration sur le marché chilien est entravée par des frictions logistiques et un scepticisme réglementaire. Le NPS négatif (-16,0) souligne la nécessité urgente de répondre aux peurs inhérentes au contrôle qualité dans le modèle de drop-shipping sans stock. Les recommandations stratégiques incluent l'optimisation de la texture pour les microclimats secs comme Santiago, l'amélioration des communications de conformité ISP pour les affirmations sur les taches foncées, et le soutien aux planificateurs indépendants avec des outils de réapprovisionnement automatisés pour réduire l'effort manuel. En alignant les récits marketing sur les besoins des peaux sensibles et la crédibilité scientifique, RIMAN peut transformer les détracteurs en promoteurs dans le paysage compétitif de la dermocosmétique chilienne."
     }
+  },
+  "dois": {
+    "kaggle": "10.34740/kaggle/dsv/22383536",
+    "huggingface": "10.57967/hf/11688"
   }
 }
